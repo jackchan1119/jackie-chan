@@ -24,7 +24,7 @@ const experience = [
     bullets: [
       'Serve as liaison to Security and Compliance teams, collecting, validating, and delivering 20 audit evidence items for ISO 27001 controls to satisfy two SOC 2 and ISO 27001 audits.',
       'Analyze and triage 15 suspect phishing emails per week using Mimecast, Exchange message tracing, and Authentication logs.',
-      'Investigate 20+ security incidents and critical CVEs, identifying 360+ devices for prioritization and reporting findings to leadership.',
+      'Investigate 20+ security incidents and critical CVEs, prioritizing findings and reporting them to leadership.',
       'Manage macOS security and compliance policies across 250 devices using Jamf Pro and AEM, using Defender and automated software deployment.',
       'Design and deploy Microsoft Intune environment with currently 53 devices (greatly scaling) enrolled at 100% compliance.',
       'Implement SAML 2.0 SSO through Microsoft Entra ID, reducing help desk tickets and strengthening group-based app assignment.'
@@ -73,7 +73,7 @@ const certifications = [
 ];
 
 const skills = [
-  { icon: ShieldCheck, title: 'Security', items: 'CrowdStrike Falcon, Mimecast, Microsoft 365 Defender, Microsoft Entra ID, ISO 27001' },
+  { icon: ShieldCheck, title: 'Security', items: 'CrowdStrike Falcon, Mimecast, Microsoft 365 Defender, Microsoft Entra ID, ISO 27001, SOC 2' },
   { icon: Network, title: 'Infrastructure', items: 'Active Directory, Azure, Exchange, Apple Business Manager, Cisco Meraki' },
   { icon: MonitorCog, title: 'Endpoint & IT', items: 'Microsoft 365, Intune, Jamf' },
   { icon: GraduationCap, title: 'Education', items: 'University of Massachusetts Amherst — B.S. Computer Engineering' }
@@ -133,7 +133,6 @@ function App() {
           <div className="fact-row">
             <div><strong>8+</strong><span>Years in IT</span></div>
             <div><strong>4K+</strong><span>Users supported</span></div>
-            <div><strong>360+</strong><span>Devices investigated</span></div>
           </div>
         </section>
 
