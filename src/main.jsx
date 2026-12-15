@@ -109,7 +109,7 @@ function App() {
               <a className="button" href="#contact"><Mail size={17} /> Get in touch</a>
               <a
                 className="button"
-                href={`${import.meta.env.BASE_URL}resume.pdf`}
+                href={`${import.meta.env.BASE_URL}resume.pdf?v=20261215`}
                 target="_blank"
                 rel="noreferrer"
               >
