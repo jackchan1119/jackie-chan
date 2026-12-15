@@ -18,16 +18,18 @@ import './certifications.css';
 const experience = [
   {
     role: 'IT Support Engineer',
-    company: 'Validity',
+    company: 'Validity Inc',
     location: 'Boston, MA',
     date: 'December 2025 – Present',
     bullets: [
-      'Serve as liaison to Security and Compliance teams, collecting, validating, and delivering 20 audit evidence items for ISO 27001 controls to satisfy two SOC 2 and ISO 27001 audits.',
-      'Analyze and triage 15 suspect phishing emails per week using Mimecast, Exchange message tracing, and Authentication logs.',
-      'Investigate 20+ security incidents and critical CVEs, prioritizing findings and reporting them to leadership.',
-      'Manage macOS security and compliance policies across 250 devices using Jamf Pro and AEM, using Defender and automated software deployment.',
-      'Design and deploy Microsoft Intune environment with currently 53 devices (greatly scaling) enrolled at 100% compliance.',
-      'Implement SAML 2.0 SSO through Microsoft Entra ID, reducing help desk tickets and strengthening group-based app assignment.'
+      'Serve as liaison to Security and Compliance teams, collecting, validating, and delivering 20 audit evidence artifacts for ISO 27001 controls to support external assessments.',
+      'Analyze and triage approximately 15 suspected phishing emails per week using Mimecast, Exchange message tracing, and Authentic8 Silo, identifying IOCs and escalating confirmed threats.',
+      'Investigate Microsoft Defender XDR alerts, impossible-travel sign-ins, and critical CVEs, reviewing Entra ID logs and assessing CVSS and device exposure across 360+ devices.',
+      'Maintain 100% endpoint protection coverage with Microsoft Defender for Endpoint across 95% of the fleet and CrowdStrike.',
+      'Manage macOS security and compliance policies across a 250-device Apple fleet with Jamf Pro and ABM, including groups and automated software deployment.',
+      'Built a Microsoft Intune environment from the ground up with Autopilot, compliance policies, configuration profiles, app deployment, and 53 devices enrolled at 100% compliance.',
+      'Implement SAML 2.0 SSO through Microsoft Entra ID for a SaaS platform serving 300+ users, with least-privilege group assignment and a separate admin portal.',
+      'Automate recurring administrative and security tasks with PowerShell, Microsoft Graph API, and Bash, with AI-assisted development and manual code review and testing.'
     ]
   },
   {
@@ -37,21 +39,22 @@ const experience = [
     date: 'October 2022 – November 2025',
     bullets: [
       'Led U.S. desktop support operations for 4,000+ employees and contractors, including executive leadership.',
-      'Managed annual deployment of 300–500 laptops for employees and contractors, with 30-day deployment turnaround.',
-      'Enforced endpoint security controls and supported compliance efforts, contributing to HMTL achieving ISO 27001:2022 certification.',
-      'Supported security toolings including CrowdStrike EDR, GlobalProtect VPN, and Biomerge secure remote support.',
-      'Managed Okta SSO applications and administered Windows endpoints via Intune, Autopilot, and Apple enrollment.'
+      'Managed annual deployment of 300+ laptops for new hires, hardware refreshes, and terminations.',
+      'Enforced endpoint security controls and supported compliance efforts that contributed to HMH achieving ISO 27001:2022 certification.',
+      'Served as the Level 2/3 escalation point across hardware, software, and network incidents.',
+      'Supported CrowdStrike EDR, GlobalProtect VPN, and Bomgar secure remote support, with ServiceNow for ticketing.',
+      'Supported Okta SSO applications, managed Windows endpoints via Intune, and oversaw Apple enrollment through Jamf Pro and ABM.'
     ]
   },
   {
-    role: 'Support & Systems Specialist',
+    role: 'Jr. System Analyst',
     company: 'Boston Red Sox',
     location: 'Boston, MA',
     date: 'July 2017 – April 2022',
     bullets: [
-      'Supported 2,000+ front office users and scouts through ServiceNow.',
-      'Administered all onboarding of new employees using Active Directory, Microsoft Exchange, Mimecast, and Cisco AnyConnect.',
-      'Registered and secured over 100 devices through MDM to support Apple Business Manager.'
+      'Supported 2,000 front office users and scouts through ServiceNow.',
+      'Administered new employee onboarding using Active Directory, Microsoft Exchange Admin Center, Mitel Connect Director, and Verizon Business Portal.',
+      'Registered new iOS devices through MDM and secured and released devices through Apple Business Manager.'
     ]
   }
 ];
@@ -73,9 +76,9 @@ const certifications = [
 ];
 
 const skills = [
-  { icon: ShieldCheck, title: 'Security', items: 'CrowdStrike Falcon, Mimecast, Microsoft 365 Defender, Microsoft Entra ID, ISO 27001, SOC 2' },
-  { icon: Network, title: 'Infrastructure', items: 'Active Directory, Azure, Exchange, Apple Business Manager, Cisco Meraki' },
-  { icon: MonitorCog, title: 'Endpoint & IT', items: 'Microsoft 365, Intune, Jamf' },
+  { icon: ShieldCheck, title: 'Security & Compliance', items: 'ISO 27001, SOC 2 audit evidence, phishing analysis, CrowdStrike, Microsoft Defender XDR, Mimecast, Entra ID' },
+  { icon: Network, title: 'Infrastructure & Identity', items: 'Active Directory, Azure, Exchange, SAML 2.0 SSO, Microsoft 365, Cisco Meraki, Okta' },
+  { icon: MonitorCog, title: 'Endpoint & IT', items: 'Intune, Autopilot, Jamf Pro, ABM, macOS, Windows 10/11, ServiceNow, Freshservice, Jira, Confluence' },
   { icon: GraduationCap, title: 'Education', items: 'University of Massachusetts Amherst — B.S. Computer Engineering' }
 ];
 
@@ -128,11 +131,12 @@ function App() {
           <p className="eyebrow">01 / ABOUT</p>
           <div className="about-grid">
             <h2>Turning hands-on IT experience into a security-focused career.</h2>
-            <p>I’m an IT Support Engineer with 8+ years of enterprise IT experience transitioning into information security and GRC. I have experience gathering evidence for ISO 27001 controls, triaging phishing emails, investigating security incidents, and help maintaining compliant endpoints across macOS and Windows environments.</p>
+            <p>I’m an IT Support Engineer with 8+ years of enterprise IT experience transitioning into information security and GRC. My hands-on work includes ISO 27001 and SOC 2 audit evidence, phishing triage, CVE and CVSS assessment, endpoint protection, identity security, SAML SSO, and macOS and Windows compliance.</p>
           </div>
           <div className="fact-row">
             <div><strong>8+</strong><span>Years in IT</span></div>
             <div><strong>4K+</strong><span>Users supported</span></div>
+            <div><strong>360+</strong><span>Devices in CVE exposure reviews</span></div>
           </div>
         </section>
 
