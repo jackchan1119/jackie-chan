@@ -136,7 +136,6 @@ function App() {
           <div className="fact-row">
             <div><strong>8+</strong><span>Years in IT</span></div>
             <div><strong>4K+</strong><span>Users supported</span></div>
-            <div><strong>360+</strong><span>Devices in CVE exposure reviews</span></div>
           </div>
         </section>
 
@@ -162,7 +161,7 @@ function App() {
 
         <section id="certifications" className="section certifications">
           <p className="eyebrow">03 / CERTIFICATIONS</p>
-          <h2 className="section-title">Certifications & credentials</h2>
+          <h2 className="section-title">Certifications</h2>
           {certifications.length ? (
             <div className="certification-grid">
               {certifications.map((cert) => (
